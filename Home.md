@@ -9,7 +9,11 @@
 
 #### Week 1 (Oct 8 - Oct 14)
 
+- [x] Consult Instructor/Mentor for start. [Link to Mentor's suggestions.](https://github.com/dhavaljk26/Alignment-of-PIE-implementation-of-Linux-Kernel-with-RFC-8033/wiki/Mentor's-Suggestions)
+- [x] Find the major differences in RFC vs. Implementation. [Link to Differences.](https://github.com/dhavaljk26/Alignment-of-PIE-implementation-of-Linux-Kernel-with-RFC-8033/wiki/Differences-in-RFC-vs.-Implementation-of-PIE)
+
+#### Week 2 (Oct 15 - Oct 21)
+
+- [ ] Find the major differences in RFC vs. Implementation (continued)
 - [ ] Go through the Linux implementation of PIE
-- [ ] Find the major differences in RFC vs. Implementation
 - [ ] Draw the work time-line and decide it's distribution
-- [ ] Consult Instructor/Mentor for start
