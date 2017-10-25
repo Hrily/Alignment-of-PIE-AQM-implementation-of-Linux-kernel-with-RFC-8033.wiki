@@ -16,4 +16,4 @@
 
 - [ ] Find the major differences in RFC vs. Implementation (continued)
 - [ ] Go through the Linux implementation of PIE
-- [ ] Draw the work time-line and decide it's distribution
+- [x] Draw the work time-line and decide it's distribution
