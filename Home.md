@@ -14,6 +14,14 @@
 
 #### Week 2 (Oct 15 - Oct 21)
 
+- [x] Find the major differences in RFC vs. Implementation (continued)
+- [x] Go through the Linux implementation of PIE
+
+#### Week 3 (Oct 22 - Oct 28)
+
+- [x] Learn how to build a Linux kernel
+
+#### Week 4 (Oct 29 - Nov 4)
+
 - [ ] Find the major differences in RFC vs. Implementation (continued)
-- [ ] Go through the Linux implementation of PIE
 - [ ] Draw the work time-line and decide it's distribution
