@@ -11,8 +11,8 @@ Following are the differences seen so far in *RFC* vs. *Implementation* of PIE:
 
 ### Changes
 
-+ [ ] Autotuning of drop probability has 3 cases in implementation vs. 6 cases in [RFC](https://tools.ietf.org/html/rfc8033#section-4.2).
-+ [ ] Change weight calculation in [Dequeue Rate Estimation](https://tools.ietf.org/html/rfc8033#section-5.2).
++ [x] Autotuning of drop probability has 3 cases in implementation vs. 6 cases in [RFC](https://tools.ietf.org/html/rfc8033#section-4.2).
++ [x] Change weight calculation in [Dequeue Rate Estimation](https://tools.ietf.org/html/rfc8033#section-5.2).
 
 ### New Implementations
 
