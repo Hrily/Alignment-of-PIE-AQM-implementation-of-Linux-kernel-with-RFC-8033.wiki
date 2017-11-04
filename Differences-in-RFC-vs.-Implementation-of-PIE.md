@@ -16,7 +16,7 @@ Following are the differences seen so far in *RFC* vs. *Implementation* of PIE:
 
 ### New Implementations
 
-+ [ ] *Implementation* lacks [Active/Inactive](https://tools.ietf.org/html/rfc8033#section-5.3).
++ [x] *Implementation* lacks [Active/Inactive](https://tools.ietf.org/html/rfc8033#section-5.3).
 + [ ] *Implementation* lacks [Derandomization](https://tools.ietf.org/html/rfc8033#section-5.4).
 
 
