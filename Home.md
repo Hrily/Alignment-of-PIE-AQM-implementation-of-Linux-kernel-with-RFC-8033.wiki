@@ -23,6 +23,6 @@
 
 #### Week 4 (Oct 29 - Nov 4)
 
-- [ ] Find the major differences in RFC vs. Implementation (continued)
-- [ ] Draw the work time-line and decide it's distribution
-- [ ] Read IETF Draft(https://tools.ietf.org/html/draft-pan-aqm-pie-00) of PIE's Linux Implementation
+- [x] Find the major differences in RFC vs. Implementation (continued)
+- [x] Draw the work time-line and decide it's distribution
+- [x] Read IETF Draft(https://tools.ietf.org/html/draft-pan-aqm-pie-00) of PIE's Linux Implementation
